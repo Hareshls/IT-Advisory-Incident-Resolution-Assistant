@@ -1,0 +1,7 @@
+ticket_id,employee_id,location,issue,priority,created_at,service,status,attempted_steps,outage_ref,issue_key
+ac178d8a-1247-47bb-a178-4bb6a592bd00,E1042,Hyderabad,Printer offline,Medium,2026-12-09 09:19,Printer,Open,PRN-001-S1;PRN-001-S2,,8eea893080ec2005a3f207167cacb54835cd44039ff400c57c0bca52da510f73
+92b2ebf6-55f7-4bda-9322-36e1086ff942,E1077,Coimbatore,Cannot send email,High,2026-12-01 09:19,Email,Closed,EML-001-S1;EML-001-S2;EML-001-S3,,29c92d8afe41aaa82665c84efac6107af9c46fe90e8e8ce4786eee0b8bee4b5f
+00bed82a-a962-47f6-9022-1eac596bd2bb,E1234,Chennai,"wifi is not working , chennai",Medium,2026-12-11 12:51,Wi-Fi,Open,,OUT-104,a956be34c79d2a0499972d4ad4895f24d7f482cc17fbbd04f159e5d1acbb218f
+0992627f-6f42-4cc5-8105-3265e1dec9cc,E1234,Delhi,"Printer not printing in Delhi, Windows",Medium,2026-12-11 13:21,Printer,Open,PRN-001-S1;PRN-001-S2;PRN-001-S3,,fc5efcc70a1bff4825f8e01b9c7c9153e46f240d68e62ccaf39a89c2314a87c7
+a03a7ff9-1065-452f-9bac-712bc7263460,E1234,Pune,"Cannot send email in Pune, E1234",High,2026-12-11 13:37,Email,Open,EML-001-S1;EML-001-S2;EML-001-S3,,8aab7924309f6876714f2447aadb671bd7d5814498140d7d9c62c9b8727defaa
+cd074717-5019-41fa-b2cd-0c6db4305e06,E1235,Chennai,My Login is not working,Medium,2026-12-11 14:15,Login,Open,LOG-001-S1;LOG-001-S2,,03eb0ddeb18633397bd29f17b14c6542f40fac005e2e7892dc10ad6858fec62c

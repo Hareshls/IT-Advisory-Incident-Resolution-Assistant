@@ -1,0 +1,16 @@
+outage_ref,location,service,status,update_text,last_updated
+OUT-104,Chennai,Wi-Fi,Active,Wireless controller fault - technicians working on it,2026-12-10 14:01
+OUT-105,Coimbatore,Printer,Active,Print server issue under investigation,2026-12-10 14:11
+OUT-091,Pune,Email,Resolved,Mail relay restored,2026-12-10 12:41
+OUT-112,Bengaluru,Printer,Resolved,Print queue service restarted by IT,2026-12-10 13:51
+OUT-106,Bengaluru,VPN,Active,VPN gateway issue under investigation,2026-12-10 13:41
+OUT-107,Hyderabad,Email,Active,Delayed mail delivery reported,2026-12-09 12:41
+OUT-088,Coimbatore,Email,Resolved,Mailbox sync delay fixed,2026-12-07 14:41
+OUT-108,Noida,Wi-Fi,Resolved,Floor 2 access point replaced,2026-12-10 14:21
+OUT-109,Noida,Wi-Fi,Active,Intermittent drops on floor 4,2026-12-10 13:41
+OUT-111,Chennai,Email,Active,Outgoing mail delayed,2026-12-10 11:41
+OUT-111,Chennai,Email,Resolved,Outgoing mail delay cleared,2026-12-10 13:41
+OUT-110,Pune,Printer,Active,Secure print release failing,2026-12-10 13:56
+OUT-110,Pune,Printer,Resolved,Secure print release restored,2026-12-10 13:56
+OUT-113,Pune,Shared Drive,Active,File server maintenance overrunning,2026-12-10 14:06
+OUT-114,Chennai,VPN,Resolved,VPN capacity issue fixed,2026-12-10 12:41

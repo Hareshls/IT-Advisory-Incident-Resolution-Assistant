@@ -1,0 +1,22 @@
+incident_id,employee_id,location,service,symptom,operating_system,error_code,resolution,resolved_at
+INC-001,E1001,Coimbatore,Wi-Fi,Connected but no internet,Windows,,Network address renewed,2026-12-07 14:41
+INC-002,E1002,Coimbatore,Wi-Fi,Wi-Fi keeps disconnecting,Windows,,Saved network removed and joined again,2026-12-04 14:41
+INC-003,E1003,Chennai,Wi-Fi,Office network not visible,macOS,,Wi-Fi turned off and on; moved closer to access point,2026-12-01 14:41
+INC-004,E1004,Pune,Wi-Fi,Slow Wi-Fi,Windows,,Moved to a less crowded area and paused large downloads,2026-11-28 14:41
+INC-005,E1005,Hyderabad,Wi-Fi,Connected but no internet,macOS,,DHCP lease renewed,2026-11-25 14:41
+INC-006,E1006,Chennai,Printer,Printer offline,Windows,E11,Printer restarted and queue reopened,2026-11-22 14:41
+INC-007,E1007,Pune,Printer,Paper jam,Windows,E04,Jammed sheet removed from rear tray,2026-11-19 14:41
+INC-008,E1008,Coimbatore,Printer,Print job stuck in queue,Windows,,Stuck job cancelled and printed again,2026-11-16 14:41
+INC-009,E1009,Bengaluru,Printer,Faded or streaked printout,macOS,,IT technician replaced toner,2026-11-13 14:41
+INC-010,E1010,Noida,Printer,Printer not found,macOS,,Printer added again using the IT printer name,2026-11-10 14:41
+INC-011,E1011,Pune,Email,Cannot send email,Windows,,Message moved out of Outbox after turning off offline mode,2026-11-07 14:41
+INC-012,E1012,Chennai,Email,Not receiving email,macOS,,Message found in Junk folder,2026-11-04 14:41
+INC-013,E1013,Coimbatore,Email,Mailbox full,Windows,5.2.2,Large attachments removed and Deleted Items emptied,2026-11-01 14:41
+INC-014,E1014,Bengaluru,Email,Attachment too large,Windows,5.3.4,File shared using an approved company link,2026-10-29 14:41
+INC-015,E1015,Hyderabad,Email,Repeated sign-in prompt,Windows,,IT support refreshed the account sign-in,2026-10-26 14:41
+INC-016,E1016,Noida,Email,Email app not opening,Windows,,Laptop restarted and app updated,2026-10-23 14:41
+INC-017,E1017,Chennai,VPN,VPN will not connect,Windows,,VPN app restarted and connected,2026-10-20 14:41
+INC-018,E1018,Coimbatore,Login,Account locked,Windows,,IT unlocked the account,2026-10-17 14:41
+INC-019,E1019,Pune,Laptop,Laptop running slowly,Windows,,Disk space freed and laptop restarted,2026-10-14 14:41
+INC-020,E1020,Noida,Software,Application crashes,macOS,,Application updated,2026-10-11 14:41
+INC-021,E1021,Hyderabad,Shared Drive,Access denied to folder,Windows,,IT granted access after owner approval,2026-10-08 14:41

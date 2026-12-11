@@ -1,0 +1,77 @@
+{
+  "services": [
+    {
+      "name": "Wi-Fi",
+      "aliases": [
+        "wifi",
+        "wi fi",
+        "wireless",
+        "network",
+        "internet"
+      ],
+      "os_required": true
+    },
+    {
+      "name": "Printer",
+      "aliases": [
+        "print",
+        "printing"
+      ],
+      "os_required": true
+    },
+    {
+      "name": "Email",
+      "aliases": [
+        "mail",
+        "e-mail",
+        "outlook"
+      ],
+      "os_required": true
+    },
+    {
+      "name": "VPN",
+      "aliases": [
+        "remote access"
+      ],
+      "os_required": true
+    },
+    {
+      "name": "Login",
+      "aliases": [
+        "sign in",
+        "password",
+        "account",
+        "mfa"
+      ],
+      "os_required": false
+    },
+    {
+      "name": "Laptop",
+      "aliases": [
+        "desktop",
+        "computer",
+        "system",
+        "battery"
+      ],
+      "os_required": true
+    },
+    {
+      "name": "Software",
+      "aliases": [
+        "application",
+        "app",
+        "install"
+      ],
+      "os_required": false
+    },
+    {
+      "name": "Shared Drive",
+      "aliases": [
+        "file access",
+        "folder",
+        "network drive"
+      ],
+      "os_required": false
+    }
+  ]
+}

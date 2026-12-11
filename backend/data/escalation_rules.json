@@ -1,0 +1,206 @@
+{
+  "rules": [
+    {
+      "service": "Wi-Fi",
+      "symptom_keywords": [
+        "no internet",
+        "disconnect",
+        "dropping"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Wi-Fi",
+      "symptom_keywords": [
+        "not visible",
+        "network missing",
+        "cannot find network"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Wi-Fi",
+      "symptom_keywords": [
+        "slow",
+        "weak signal"
+      ],
+      "default_priority": "Low",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Printer",
+      "symptom_keywords": [
+        "offline",
+        "not printing",
+        "stuck",
+        "queue"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Printer",
+      "symptom_keywords": [
+        "paper jam",
+        "jammed"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Printer",
+      "symptom_keywords": [
+        "faded",
+        "streak",
+        "blank page"
+      ],
+      "default_priority": "Low",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Printer",
+      "symptom_keywords": [
+        "not found",
+        "add printer"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Email",
+      "symptom_keywords": [
+        "cannot send",
+        "not sending",
+        "not receiving",
+        "app not opening"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Email",
+      "symptom_keywords": [
+        "sign-in",
+        "password prompt"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Email",
+      "symptom_keywords": [
+        "mailbox full",
+        "attachment"
+      ],
+      "default_priority": "Low",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Email",
+      "symptom_keywords": [
+        "phishing",
+        "suspicious",
+        "clicked a link"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 0
+    },
+    {
+      "service": "VPN",
+      "symptom_keywords": [
+        "connection failure",
+        "cannot connect",
+        "will not connect"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "VPN",
+      "symptom_keywords": [
+        "not reachable",
+        "disconnect"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Login",
+      "symptom_keywords": [
+        "locked",
+        "forgot password",
+        "expired"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 1
+    },
+    {
+      "service": "Login",
+      "symptom_keywords": [
+        "mfa",
+        "verification code"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Laptop",
+      "symptom_keywords": [
+        "slow",
+        "hanging"
+      ],
+      "default_priority": "Low",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Laptop",
+      "symptom_keywords": [
+        "battery",
+        "not charging"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Software",
+      "symptom_keywords": [
+        "install"
+      ],
+      "default_priority": "Low",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Software",
+      "symptom_keywords": [
+        "crash",
+        "error"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 3
+    },
+    {
+      "service": "Shared Drive",
+      "symptom_keywords": [
+        "cannot open",
+        "drive missing"
+      ],
+      "default_priority": "High",
+      "escalate_after_attempts": 2
+    },
+    {
+      "service": "Shared Drive",
+      "symptom_keywords": [
+        "access denied",
+        "permission"
+      ],
+      "default_priority": "Medium",
+      "escalate_after_attempts": 1
+    }
+  ],
+  "default_rule": {
+    "default_priority": "Medium",
+    "escalate_after_attempts": 3
+  }
+}
